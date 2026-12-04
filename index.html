@@ -4,13 +4,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paulo Júnior · Desenvolvedor Backend Java</title>
+  <title>Paulo Júnior · Desenvolvedor Java Júnior</title>
   <meta name="description"
-    content="Portfólio de Paulo Júnior, desenvolvedor Java e Flutter de Cachoeirinha (RS): ProfAdm, PigmentaApp, Teacher Patrícia, Mulheres Protegidas e Paulo Jr Manutenção.">
-  <meta property="og:title" content="Paulo Júnior · Desenvolvedor Backend Java">
-  <meta property="og:description" content="Backend em Java que chega à produção. Spring Boot, APIs REST e Flutter.">
+    content="Portfólio de Paulo Júnior, desenvolvedor Java júnior (back-end) de Cachoeirinha (RS): ProfAdm com cobranças reais em produção, PigmentaApp na Google Play e sites para clientes. Remoto ou híbrido em Porto Alegre e região.">
+  <meta property="og:title" content="Paulo Júnior · Desenvolvedor Java Júnior">
+  <meta property="og:description" content="Java, Spring Boot e APIs REST em produção, com cobranças reais, e app Flutter na Google Play.">
   <meta property="og:url" content="https://paulojr.dev.br/">
   <link rel="canonical" href="https://paulojr.dev.br/">
+  <link rel="alternate" hreflang="pt-BR" href="https://paulojr.dev.br/">
+  <link rel="alternate" hreflang="en" href="https://paulojr.dev.br/en/">
   <meta name="color-scheme" content="dark light">
   <link rel="icon"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2312161A'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%235EEAD4'%3EPJ%3C/text%3E%3C/svg%3E">
@@ -20,6 +22,7 @@
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extras.css">
 
   <script type="application/ld+json">
   {
@@ -28,8 +31,8 @@
     "@id": "https://paulojr.dev.br/#paulo",
     "name": "Paulo Júnior",
     "url": "https://paulojr.dev.br/",
-    "jobTitle": "Desenvolvedor Backend Java",
-    "description": "Analista e desenvolvedor de sistemas em Cachoeirinha (RS), com foco em backend Java, Spring Boot e APIs REST, e apps mobile com Flutter.",
+    "jobTitle": "Desenvolvedor Java Júnior",
+    "description": "Desenvolvedor back-end Java júnior em Cachoeirinha (RS), em transição de carreira, com foco em Spring Boot, APIs REST e PostgreSQL, e apps mobile com Flutter.",
     "email": "mailto:contato@paulojr.dev.br",
     "address": {
       "@type": "PostalAddress",
@@ -37,7 +40,8 @@
       "addressRegion": "RS",
       "addressCountry": "BR"
     },
-    "knowsAbout": ["Java", "Spring Boot", "APIs REST", "PostgreSQL", "MySQL", "Docker", "Flutter", "Dart", "JavaScript"],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "UNIASSELVI" },
+    "knowsAbout": ["Java", "Spring Boot", "Spring Security", "APIs REST", "PostgreSQL", "Flyway", "Docker", "Linux", "Webhooks", "Flutter", "Dart", "Firebase"],
     "sameAs": [
       "https://github.com/PauloFOJr",
       "https://www.linkedin.com/in/paulofojunior"
@@ -55,8 +59,10 @@
       <nav class="nav" aria-label="Principal">
         <a href="#projetos">projetos</a>
         <a href="#stack">stack</a>
+        <a href="#trajetoria">trajetória</a>
         <a href="#sobre">sobre</a>
         <a href="#contato">contato</a>
+        <a href="en/" hreflang="en" lang="en">EN</a>
         <button class="theme" id="theme" type="button" aria-label="Alternar para o tema claro" aria-pressed="false">
           <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -74,18 +80,20 @@
 
     <main>
       <div class="hero">
-        <p class="where">Cachoeirinha, RS · Backend Java · Flutter</p>
+        <p class="where">Cachoeirinha, RS · Java Júnior · Back-end</p>
         <h1>
           <span class="h1-nome">Paulo Júnior</span><span class="sr-sep">, </span>
-          <span class="h1-cargo">Desenvolvedor Backend Java e Flutter</span>
+          <span class="h1-cargo">Desenvolvedor Java Júnior (Back-end)</span>
         </h1>
         <p class="slogan">Grandes soluções para pequenos problemas.</p>
-        <p class="lead">Construo APIs com Spring Boot e sistemas que clientes reais usam todos os dias.</p>
+        <p class="lead">Coloquei em produção, sozinho, um sistema Java com cobranças reais e um app Flutter na Google Play. Busco minha primeira vaga como desenvolvedor back-end Java júnior ou full stack.</p>
         <div class="actions">
           <a class="btn primary" href="#projetos">Ver projetos</a>
+          <a class="btn" href="assets/curriculo-paulo-junior.pdf" download>Currículo (PDF)</a>
           <a class="btn" href="https://github.com/PauloFOJr" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="https://www.linkedin.com/in/paulofojunior" target="_blank" rel="noopener">LinkedIn</a>
         </div>
+        <p class="avail">Disponível · remoto ou híbrido em Porto Alegre e região</p>
       </div>
 
       <section id="projetos" aria-labelledby="h-proj">
@@ -99,11 +107,15 @@
               alt="Dashboard do ProfAdm com previsão de receita, despesas pagas e parcelas em atraso" width="1120"
               height="560" loading="lazy">
             <div class="body">
-              <p class="tag">Em produção · SaaS em evolução</p>
+              <p class="tag">Em produção · Uso real · Multi-professor em desenvolvimento</p>
               <h4><a href="https://profadm.paulojr.dev.br" target="_blank" rel="noopener">ProfAdm</a></h4>
-              <p>Contratos, horas-aula e cobranças PIX e boleto para professores particulares. Usado no dia a dia por
-                uma professora de inglês.</p>
-              <div class="stack">Java 21 · Spring Boot · PostgreSQL · Asaas</div>
+              <p>Sistema web para professores particulares: alunos, contratos, horas-aula, cobranças PIX e boleto e relatório do MEI. Usado no dia a dia por uma professora de inglês.</p>
+              <ul class="facts">
+                <li>Integração com a API de produção do Asaas: cobranças, webhooks e conciliação, validadas antes em sandbox.</li>
+                <li>Spring Security com autenticação em dois fatores (TOTP).</li>
+                <li>Migrações com Flyway e deploy com Docker em VPS Linux.</li>
+              </ul>
+              <div class="stack">Java 21 · Spring Boot · Spring Security · PostgreSQL · Flyway · Thymeleaf · Docker · Asaas</div>
               <div class="links">
                 <a href="https://github.com/PauloFOJr/Prof-Adm-Showcase" target="_blank" rel="noopener">Showcase</a>
                 <a href="https://profadm.paulojr.dev.br" target="_blank" rel="noopener">Site</a>
@@ -116,10 +128,15 @@
               alt="PigmentaApp em dois celulares, mostrando uma proposta de orçamento com serviços e valor total"
               width="1120" height="560" loading="lazy">
             <div class="body">
-              <p class="tag">Google Play · Mobile</p>
+              <p class="tag">Google Play · Mobile e web</p>
               <h4><a href="https://pigmentapp.paulojr.dev.br/" target="_blank" rel="noopener">PigmentaApp</a></h4>
-              <p>Orçamentos em PDF para pintores, enviados direto por WhatsApp.</p>
-              <div class="stack">Flutter · Dart · Firebase</div>
+              <p>App para pintores gerarem orçamentos em PDF e enviarem direto por WhatsApp.</p>
+              <ul class="facts">
+                <li>Dados no Cloud Firestore, sincronizados por usuário, com Firebase Authentication.</li>
+                <li>PDF gerado no dispositivo, numeração sequencial de propostas e endereço pela API ViaCEP.</li>
+                <li>Versão web em Flutter Web, no mesmo projeto Firebase.</li>
+              </ul>
+              <div class="stack">Flutter · Dart · Firebase · ViaCEP</div>
               <div class="links">
                 <a href="https://play.google.com/store/apps/details?id=com.juniorpfo.pigmentapp" target="_blank"
                   rel="noopener">Google Play</a>
@@ -131,25 +148,8 @@
 
         </div>
 
-        <h3 class="sub" id="h-sites">Sites</h3>
+        <h3 class="sub" id="h-sites">Outros trabalhos · sites e front-end</h3>
         <div class="grid grid-sites" aria-labelledby="h-sites">
-
-          <article class="card tp">
-            <img class="thumb" src="assets/teacher-patricia.webp"
-              alt="Página da Teacher Patrícia: Business & Tech English, com o selo de parceira da Flexge" width="1120"
-              height="560" loading="lazy">
-            <div class="body">
-              <p class="tag">No ar · Cliente real</p>
-              <h4><a href="https://www.teacherpatricia.net/" target="_blank" rel="noopener">Teacher Patrícia</a></h4>
-              <p>Site de professora de inglês online, com tema claro e escuro e páginas de serviços.</p>
-              <div class="stack">HTML · CSS · JavaScript</div>
-              <div class="links">
-                <a href="https://github.com/PauloFOJr/Ingles-Fundamental-Landing-Page" target="_blank"
-                  rel="noopener">Código</a>
-                <a href="https://www.teacherpatricia.net/" target="_blank" rel="noopener">Site</a>
-              </div>
-            </div>
-          </article>
 
           <article class="card mp">
             <img class="thumb" src="assets/mulheres-protegidas.webp"
@@ -166,6 +166,23 @@
                 <a href="https://github.com/PauloFOJr/Mulheres-Protegidas-Cachoeirinha" target="_blank"
                   rel="noopener">Código</a>
                 <a href="https://mulheres-protegidas.paulojr.dev.br" target="_blank" rel="noopener">Site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card tp">
+            <img class="thumb" src="assets/teacher-patricia.webp"
+              alt="Página da Teacher Patrícia: Business & Tech English, com o selo de parceira da Flexge" width="1120"
+              height="560" loading="lazy">
+            <div class="body">
+              <p class="tag">No ar · Cliente real</p>
+              <h4><a href="https://www.teacherpatricia.net/" target="_blank" rel="noopener">Teacher Patrícia</a></h4>
+              <p>Site de professora de inglês online, com tema claro e escuro e páginas de serviços.</p>
+              <div class="stack">HTML · CSS · JavaScript</div>
+              <div class="links">
+                <a href="https://github.com/PauloFOJr/Ingles-Fundamental-Landing-Page" target="_blank"
+                  rel="noopener">Código</a>
+                <a href="https://www.teacherpatricia.net/" target="_blank" rel="noopener">Site</a>
               </div>
             </div>
           </article>
@@ -205,12 +222,12 @@
             </ul>
           </div>
           <div class="group">
-            <h3>Frameworks</h3>
+            <h3>Back-end</h3>
             <ul>
               <li>Spring Boot</li>
-              <li>Flutter</li>
+              <li>Spring Security</li>
+              <li>APIs REST</li>
               <li>Thymeleaf</li>
-              <li>Firebase</li>
             </ul>
           </div>
           <div class="group">
@@ -220,11 +237,23 @@
               <li>MySQL</li>
               <li>Flyway</li>
               <li>Docker</li>
+              <li>Linux (VPS)</li>
             </ul>
           </div>
           <div class="group">
-            <h3>Ferramentas</h3>
+            <h3>Integrações</h3>
             <ul>
+              <li>Asaas (PIX e boleto)</li>
+              <li>Webhooks</li>
+              <li>2FA (TOTP)</li>
+              <li>ViaCEP</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Mobile e ferramentas</h3>
+            <ul>
+              <li>Flutter</li>
+              <li>Firebase</li>
               <li>Git e GitHub</li>
               <li>IntelliJ IDEA</li>
               <li>VS Code</li>
@@ -234,22 +263,65 @@
         </div>
       </section>
 
+      <section id="trajetoria" aria-labelledby="h-traj">
+        <h2 id="h-traj">Trajetória</h2>
+        <div class="trilha">
+          <div>
+            <h3 class="sub">Experiência</h3>
+            <ul class="tl">
+              <li>
+                <strong>Desenvolvedor Back-end Java · ProfAdm</strong>
+                <span>Projeto próprio · out/2026 – atual</span>
+                <p>Sistema web em produção, com Java 21, Spring Boot, Spring Security, PostgreSQL e integração com o Asaas. Próximos passos: multi-professor e portal do aluno.</p>
+              </li>
+              <li>
+                <strong>Desenvolvedor Flutter · PigmentaApp</strong>
+                <span>Projeto pessoal · set/2026 – atual</span>
+                <p>App publicado na Google Play, com Firebase e geração de PDF, e versão web lançada em out/2026.</p>
+              </li>
+              <li>
+                <strong>Paulo Júnior · Manutenção e Serviços</strong>
+                <span>Autônomo · nov/2017 – atual</span>
+                <p>Atendimento direto ao cliente: diagnóstico, orçamento, execução, gestão da própria agenda, prazos e emissão de cobranças.</p>
+              </li>
+            </ul>
+            <p class="tl-old">Antes: auxiliar de produção na Rica Ind. e Comércio (2013–2016) e motorista na Saturnino Lavagem de Veículos (2010–2012).</p>
+          </div>
+          <div>
+            <h3 class="sub">Formação</h3>
+            <ul class="tl">
+              <li>
+                <strong>Análise e Desenvolvimento de Sistemas</strong>
+                <span>Tecnólogo · UNIASSELVI · conclusão em 2026/2</span>
+              </li>
+              <li>
+                <strong>Mecânica Industrial</strong>
+                <span>Técnico · Escola Técnica Parobé · 2003 – 2005</span>
+              </li>
+              <li>
+                <strong>Manutenção Mecânica Industrial</strong>
+                <span>Profissionalizante · SENAI-RS · 2006 – 2007</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section id="sobre" class="about" aria-labelledby="h-sobre">
         <h2 id="h-sobre">Sobre</h2>
-        <p>Sou analista e desenvolvedor de sistemas em Cachoeirinha (RS), com foco em backend Java, Spring Boot e APIs
-          REST. Também desenvolvo apps mobile com Flutter/Dart e Desenvolvimento Web com HTML5 e CSS3 e JavaScript.</p>
-        <p>Gosto de projetos que resolvem um problema real. O ProfAdm, por exemplo, nasceu para uma professora que hoje
-          usa o sistema todos os dias. Acredito que código limpo é uma forma de respeito pelos colegas de equipe.</p>
+        <p>Sou desenvolvedor back-end Java em transição de carreira, em Cachoeirinha (RS). Por 8 anos atendi clientes como autônomo na manutenção residencial, e foi isso que me ensinou a entender o problema antes de escrever a primeira linha.</p>
+        <p>Concluo Análise e Desenvolvimento de Sistemas na Uniasselvi em 2026/2. Neste ano coloquei em produção, sozinho, o ProfAdm, que uma professora usa todos os dias, e publiquei o PigmentaApp na Google Play. Trabalho no ciclo completo, da modelagem do banco ao deploy, com código versionado no Git e foco em quem vai usar.</p>
+        <p>Busco vaga de desenvolvedor júnior back-end Java ou full stack, remota ou híbrida em Porto Alegre e região.</p>
       </section>
 
       <section id="contato" class="contact" aria-labelledby="h-contato">
         <h2 id="h-contato">Contato</h2>
-        <p>Quer conversar sobre Java, backend ou uma oportunidade? Me chame por e-mail ou LinkedIn.</p>
+        <p>Tem uma vaga de Java júnior ou quer conversar sobre backend? Me chame por e-mail ou LinkedIn.</p>
         <div class="actions">
           <a class="btn primary" href="mailto:contato@paulojr.dev.br">contato@paulojr.dev.br</a>
           <a class="btn" href="https://www.linkedin.com/in/paulofojunior" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="https://github.com/PauloFOJr" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://wa.me/5551989406950" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" href="assets/curriculo-paulo-junior.pdf" download>Currículo (PDF)</a>
         </div>
       </section>
     </main>
